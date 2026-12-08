@@ -30,3 +30,4 @@ segment-anything
 matplotlib==3.10.0
 notebook
 wordcloud==1.9.6
+seqeval

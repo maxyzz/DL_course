@@ -3,3 +3,5 @@ data
 *.csv
 *.pt
 emails.txt
+*.arrow
+*.json
